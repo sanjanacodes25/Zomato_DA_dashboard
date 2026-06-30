@@ -1,0 +1,16 @@
+# Raw data (don't push Kaggle's licensed files)
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# PyCharm
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
